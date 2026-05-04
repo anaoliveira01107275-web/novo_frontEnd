@@ -3,7 +3,7 @@ import { Aluno } from "@/interfaces/alunos";
 import { useParams } from "next/navigation";
 import { useEffect, useState, SubmitEvent } from "react";
 import { getAluno, updateAluno } from "../actions";
-import { useRouter } from "next/router";
+import { useRouter } from "next/navigation";
 
 export default function AlunoPage() {
     const { id } = useParams();

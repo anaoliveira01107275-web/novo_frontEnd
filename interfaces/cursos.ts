@@ -3,8 +3,8 @@ import { AlunoData } from "./alunos";
 export interface CursoData {
     id: number;
     nome: string;
-    professor?: string;
-    cargaHoraria: string;
+    tempo: string;
+    curso: string;
     descricao: string;
     createdAt: Date;
     updateAt: Date;
